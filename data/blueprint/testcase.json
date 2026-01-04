@@ -1,0 +1,11 @@
+{
+    "root": { "class": "grid2" },
+    "props": {},
+    "options": {},
+    "name":{"type":"input","parent": "props","class":"tile"},
+    "category":{"type":"select","file":"tags.json","value":"@regression","parent":"props","class":"tile"},
+    "description":{"type":"textarea","parent": "props","class":"tile"},
+    "tags":{"type":"checkbox","file":"tags.json","parent": "options","class":"tile"},
+    "tags2":{"type":"radio","file":"tags.json","parent": "options","class":"tile"},
+    "actions":{"type":"table","file":"action.json","class":"tile grid-column2"}
+}

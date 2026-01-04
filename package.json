@@ -1,0 +1,43 @@
+{
+  "name": "testgui",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "rollup": "rollup -c",
+    "build": "rollup -c",
+    "start": "",
+    "watch": "rollup -c -w",
+    "watch_old": "tsc --watch",
+    "build_old": "rm -rf ./dist/ && tsc",
+    "dev": "npx @neutralinojs/neu run",
+    "update": "npx @neutralinojs/neu update",
+    "release": "npx @neutralinojs/neu build --release"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@rollup/plugin-replace": "^6.0.3",
+    "@rollup/plugin-typescript": "^12.3.0",
+    "@solidjs/router": "^0.15.3",
+    "@types/node": "^24.6.0",
+    "@typescript-eslint/parser": "^8.44.0",
+    "eslint": "^9.36.0",
+    "prettier": "^3.6.2",
+    "remixicon": "^4.7.0",
+    "rollup": "^4.52.0",
+    "rollup-plugin-execute": "^1.1.1",
+    "rollup-plugin-import-css": "^4.1.0",
+    "rollup-plugin-surplus": "^0.5.0",
+    "rollup-plugin-typescript-paths": "^1.5.0",
+    "rollup-plugin-typescript2": "^0.36.0",
+    "rollup-preset-solid": "^3.0.0",
+    "solid-js": "^1.9.10",
+    "surplus": "^0.5.3",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.2"
+  }
+}

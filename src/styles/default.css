@@ -1,0 +1,129 @@
+:root {
+    --background-color: rgba(1, 1, 1, 1);
+    --panel-bg-color: rgba(15, 15, 15, 1);
+    --font-color: rgba(255, 255, 255, 1);;
+    --border-color: rgba(30, 30, 30, 1);
+}
+
+html, body {
+    padding: 0;
+    margin: 0;
+    height: 99.9%;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--font-color);
+}
+
+dialog {
+   color: var(--font-color);
+}
+
+a {
+    color: #fff;
+}
+
+a:hover {
+    color: #aaa;
+}
+
+button {
+    border: solid 0.125rem #333;
+    background-color: #1a1a1a;
+    color: white;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+}
+
+button + button {
+    margin-left: 0.5rem;
+}
+
+div + button {
+    margin-top: 1rem;
+}
+
+button:hover {
+    background-color: #222;
+    transition: 0.5s;
+    color: white;
+}
+
+button.add:after {
+    content: "+";
+}
+
+legend {
+    text-transform: capitalize;
+    color: #888;
+}
+
+fieldset {
+    display: flex;
+    vertical-align: middle;
+    justify-content: center;
+    align-items: center;
+    border: solid 0.12rem #333;
+    padding: 1rem;
+    margin: 0;
+}
+
+input {
+    padding: 0.25rem 0.5rem;
+}
+
+input[type="checkbox"], input[type="radio"] {
+    -ms-appearance: none; /* IE */
+    -moz-appearance: none; /* FF */
+    -webkit-appearance: none; /* Safari and Chrome */
+    -o-appearance: none; 
+    appearance: none;
+    padding: 0;
+    margin: 0;
+}
+
+input[type="checkbox"], input[type="radio"] {
+    display: inline-block;
+    background-color: #181818;
+    border: solid 0.12rem #333;
+    vertical-align: middle;
+    height: 1rem;
+    width: 1rem;
+}
+
+label {
+    vertical-align: middle;
+    text-transform: capitalize;
+}
+
+input[type="radio"] {
+    border-radius: 1rem;
+}
+
+input + label {
+    padding-left: 0.5rem;
+    text-align: left;
+}
+
+/*
+label:has(+input) {
+    text-align: right;
+}
+*/
+
+input[type="checkbox"]:checked {
+    background-color: #0f0;
+}
+
+input[type="radio"]:checked {
+    background-color: #0f0;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin: 0;
+    margin-bottom: 1rem;
+    text-transform: capitalize;
+}

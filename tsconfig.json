@@ -1,0 +1,29 @@
+{
+    "compilerOptions": {
+        "paths": {
+            "@ui/*": ["./src/ui/*"],
+            "@lib/*": ["./src/libs/*"],
+            "@style/*": ["./src/styles/*"],
+            "@page/*": ["./src/pages/*"],
+            "@/*": ["./src/*"]
+        },
+        "noEmit": true,
+        "baseUrl": "./",
+        "rootDir": "./",
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "target": "ESNext",
+        "types": ["@types/node"],
+        "jsx": "preserve",
+        "jsxImportSource": "solid-js",
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "isolatedModules": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "strict": true,
+        "declaration": false,
+        "allowUmdGlobalAccess": false
+    },
+    "exclude": ["node_modules"]
+}
